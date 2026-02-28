@@ -134,8 +134,8 @@ class FireSmokeTracker:
     
     def __init__(self, weights_path=None, conf_threshold=0.3, use_deepsort=True):
         self.conf_threshold = conf_threshold
-        self.class_names = {0: 'smoke', 1: 'fire'}
-        self.class_colors = {0: (128, 128, 128), 1: (0, 0, 255)}
+        self.class_names = {0: 'smoke', 1: 'fire', 2: 'box'}
+        self.class_colors = {0: (128, 128, 128), 1: (0, 0, 255), 2: (0, 255, 0)}
         
         # 初始化检测器
         self.detector = None

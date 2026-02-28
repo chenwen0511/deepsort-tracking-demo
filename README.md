@@ -167,7 +167,7 @@ python track.py --weights my_custom_model.pt
 - **框架**: Ultralytics YOLOv8
 - **版本**: 8.3.247
 - **训练日期**: 2026-01-09
-- **检测类别**: smoke (烟雾), fire (火焰)
+- **检测类别**: smoke (烟雾), fire (火焰), box (盒子)
 - **模型大小**: ~6.2 MB
 - **输入尺寸**: 640x640 (自动调整)
 
